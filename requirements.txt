@@ -1,0 +1,11 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+sentence-transformers
+streamlit
+faiss-cpu
+cohere
+langchain-community
+langchain-text-splitters
+pypdf
+numpy
+pandas
